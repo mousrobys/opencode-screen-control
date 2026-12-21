@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Workflow: Look, Confirm, Act, Verify">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#141a33"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="250" rx="22" fill="url(#bg)"/>
+  <g opacity="0.12" fill="#94a3b8">
+    <circle cx="40" cy="30" r="1.5"/><circle cx="100" cy="30" r="1.5"/><circle cx="160" cy="30" r="1.5"/><circle cx="220" cy="30" r="1.5"/><circle cx="280" cy="30" r="1.5"/><circle cx="340" cy="30" r="1.5"/>
+    <circle cx="40" cy="210" r="1.5"/><circle cx="100" cy="210" r="1.5"/><circle cx="160" cy="210" r="1.5"/><circle cx="220" cy="210" r="1.5"/><circle cx="280" cy="210" r="1.5"/><circle cx="340" cy="210" r="1.5"/>
+    <circle cx="860" cy="30" r="1.5"/><circle cx="920" cy="30" r="1.5"/><circle cx="980" cy="30" r="1.5"/><circle cx="1040" cy="30" r="1.5"/><circle cx="1100" cy="30" r="1.5"/><circle cx="1160" cy="30" r="1.5"/>
+    <circle cx="860" cy="210" r="1.5"/><circle cx="920" cy="210" r="1.5"/><circle cx="980" cy="210" r="1.5"/><circle cx="1040" cy="210" r="1.5"/><circle cx="1100" cy="210" r="1.5"/><circle cx="1160" cy="210" r="1.5"/>
+  </g>
+
+  <!-- Step 1: LOOK -->
+  <g transform="translate(45,45)">
+    <rect width="235" height="160" rx="18" fill="#111827" stroke="#1f2a44"/>
+    <rect x="18" y="18" width="52" height="52" rx="14" fill="#0e7490" opacity="0.25"/>
+    <g transform="translate(28,28)" fill="none" stroke="url(#cyan)" stroke-width="3" stroke-linecap="round" filter="url(#glow)">
+      <path d="M2,12 V4 a2,2 0 0 1 2,-2 h8"/>
+      <path d="M20,2 h8 a2,2 0 0 1 2,2 v8"/>
+      <path d="M30,20 v8 a2,2 0 0 1 -2,2 h-8"/>
+      <path d="M12,30 h-8 a2,2 0 0 1 -2,-2 v-8"/>
+      <circle cx="16" cy="16" r="4" fill="url(#cyan)" stroke="none"/>
+    </g>
+    <text x="84" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748b" letter-spacing="2">STEP 1</text>
+    <text x="84" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">LOOK</text>
+    <text x="20" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cbd5e1">Screenshot the screen,</text>
+    <text x="20" y="123" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cbd5e1">list the windows, read the</text>
+    <text x="20" y="144" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cbd5e1">pixels. No guessing.</text>
+  </g>
+
+  <line x1="290" y1="125" x2="330" y2="125" stroke="#64748b" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+
+  <!-- Step 2: CONFIRM -->
+  <g transform="translate(340,45)">
+    <rect width="235" height="160" rx="18" fill="#111827" stroke="#1f2a44"/>
+    <rect x="18" y="18" width="52" height="52" rx="14" fill="#b45309" opacity="0.25"/>
+    <g transform="translate(29,29)" fill="none" stroke="url(#amber)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+      <path d="M4,15 L14,25 L30,6"/>
+    </g>
+    <text x="84" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748b" letter-spacing="2">STEP 2</text>
+    <text x="84" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">CONFIRM</text>
+    <text x="20" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cbd5e1">Clicks, typing, launches</text>
+    <text x="20" y="123" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cbd5e1">and hotkeys ask the user</text>
+    <text x="20" y="144" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cbd5e1">first. Read-only is free.</text>
+  </g>
+
+  <line x1="585" y1="125" x2="625" y2="125" stroke="#64748b" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+
+  <!-- Step 3: ACT -->
+  <g transform="translate(635,45)">
+    <rect width="235" height="160" rx="18" fill="#111827" stroke="#1f2a44"/>
+    <rect x="18" y="18" width="52" height="52" rx="14" fill="#6d28d9" opacity="0.25"/>
+    <g transform="translate(28,28)" fill="none" stroke="url(#violet)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+      <path d="M5,3 L27,13 L17,16 L13,26 Z" fill="url(#violet)" stroke="none"/>
+    </g>
+    <text x="84" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748b" letter-spacing="2">STEP 3</text>
+    <text x="84" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">ACT</text>
+    <text x="20" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cbd5e1">One mouse or keyboard</text>
+    <text x="20" y="123" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cbd5e1">action, or a window / app</text>
+    <text x="20" y="144" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cbd5e1">command. Then stop.</text>
+  </g>
+
+  <line x1="880" y1="125" x2="920" y2="125" stroke="#64748b" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+
+  <!-- Step 4: VERIFY -->
+  <g transform="translate(930,45)">
+    <rect width="225" height="160" rx="18" fill="#111827" stroke="#1f2a44"/>
+    <rect x="18" y="18" width="52" height="52" rx="14" fill="#047857" opacity="0.25"/>
+    <g transform="translate(29,27)" fill="none" stroke="url(#green)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+      <circle cx="13" cy="13" r="9"/>
+      <path d="M20,20 L29,29"/>
+      <path d="M9,13 L12,16 L17,10"/>
+    </g>
+    <text x="84" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748b" letter-spacing="2">STEP 4</text>
+    <text x="84" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">VERIFY</text>
+    <text x="20" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cbd5e1">Fresh screenshot after</text>
+    <text x="20" y="123" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cbd5e1">every step. If it failed,</text>
+    <text x="20" y="144" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#cbd5e1">look again - never spam.</text>
+  </g>
+
+  <!-- Loop back arrow -->
+  <g fill="none" stroke="#475569" stroke-width="2.5" stroke-dasharray="7 7" stroke-linecap="round">
+    <path d="M1042,214 V228 Q1042,236 1034,236 H91 Q83,236 83,228 V216"/>
+  </g>
+  <polygon points="83,208 76,222 90,222" fill="#475569"/>
+  <text x="563" y="233" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle" letter-spacing="2">REPEAT UNTIL THE TASK IS DONE</text>
+</svg>

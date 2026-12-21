@@ -1,0 +1,7 @@
+# Build output / release artifacts (attached to GitHub Releases, not committed)
+dist/
+
+# Local temp files
+*.log
+Thumbs.db
+.DS_Store

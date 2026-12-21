@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-label="Screen Control feature overview">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080c18"/>
+      <stop offset="1" stop-color="#101830"/>
+    </linearGradient>
+    <radialGradient id="fglow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fglow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fgrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0 L0 0 0 30" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="640" fill="url(#fbg)"/>
+  <rect width="1200" height="640" fill="url(#fgrid)"/>
+  <circle cx="160" cy="80" r="300" fill="url(#fglow1)"/>
+  <circle cx="1060" cy="580" r="340" fill="url(#fglow2)"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <rect x="480" y="34" width="240" height="32" rx="16" fill="#0f172a" stroke="#1e3a5f"/>
+    <text x="600" y="55" font-size="13" fill="#7dd3fc" letter-spacing="2">SIX SCRIPTS · ONE SKILL</text>
+    <text x="600" y="112" font-size="38" font-weight="800" fill="#f8fafc">Everything an agent needs to drive the GUI</text>
+    <text x="600" y="146" font-size="17" fill="#94a3b8">No dependencies · physical-pixel coordinates · multi-monitor aware · DPI aware</text>
+  </g>
+
+  <!-- Cards: 3 columns x 2 rows -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <!-- 1 Screenshots -->
+    <g transform="translate(60,190)">
+      <rect width="344" height="176" rx="18" fill="#0d1428" stroke="#1e2a44"/>
+      <rect x="20" y="20" width="46" height="46" rx="12" fill="#0e7490" fill-opacity="0.3"/>
+      <g transform="translate(30,30)" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round">
+        <path d="M2,10 V4 a2,2 0 0 1 2,-2 h6"/>
+        <path d="M16,2 h6 a2,2 0 0 1 2,2 v6"/>
+        <path d="M24,16 v6 a2,2 0 0 1 -2,2 h-6"/>
+        <path d="M10,24 h-6 a2,2 0 0 1 -2,-2 v-6"/>
+        <circle cx="13" cy="13" r="3.5" fill="#22d3ee" stroke="none"/>
+      </g>
+      <text x="80" y="42" font-size="20" font-weight="700" fill="#f1f5f9">Screenshots</text>
+      <text x="80" y="62" font-size="13" fill="#38bdf8">screenshot.ps1</text>
+      <text x="22" y="102" font-size="15" fill="#cbd5e1">Whole virtual desktop, one monitor or a</text>
+      <text x="22" y="126" font-size="15" fill="#cbd5e1">region. PNG / JPEG, optional downscale,</text>
+      <text x="22" y="150" font-size="15" fill="#cbd5e1">monitor list with physical coordinates.</text>
+    </g>
+
+    <!-- 2 Mouse -->
+    <g transform="translate(428,190)">
+      <rect width="344" height="176" rx="18" fill="#0d1428" stroke="#1e2a44"/>
+      <rect x="20" y="20" width="46" height="46" rx="12" fill="#6d28d9" fill-opacity="0.35"/>
+      <path d="M32,31 L54,43 L44,45 L40,55 Z" fill="#a78bfa" transform="translate(-1,-1)"/>
+      <text x="80" y="42" font-size="20" font-weight="700" fill="#f1f5f9">Mouse</text>
+      <text x="80" y="62" font-size="13" fill="#a78bfa">mouse.ps1</text>
+      <text x="22" y="102" font-size="15" fill="#cbd5e1">Smooth hover moves, left / right / middle</text>
+      <text x="22" y="126" font-size="15" fill="#cbd5e1">clicks, double-click, drag, scroll and</text>
+      <text x="22" y="150" font-size="15" fill="#cbd5e1">press / release for custom gestures.</text>
+    </g>
+
+    <!-- 3 Keyboard -->
+    <g transform="translate(796,190)">
+      <rect width="344" height="176" rx="18" fill="#0d1428" stroke="#1e2a44"/>
+      <rect x="20" y="20" width="46" height="46" rx="12" fill="#6d28d9" fill-opacity="0.35"/>
+      <g transform="translate(28,30)" fill="none" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round">
+        <rect x="0" y="2" width="30" height="24" rx="5"/>
+        <path d="M5,9 h3 M11,9 h3 M17,9 h3 M23,9 h2 M5,15 h3 M11,15 h3 M17,15 h9 M5,21 h14"/>
+      </g>
+      <text x="80" y="42" font-size="20" font-weight="700" fill="#f1f5f9">Keyboard</text>
+      <text x="80" y="62" font-size="13" fill="#a78bfa">keyboard.ps1</text>
+      <text x="22" y="102" font-size="15" fill="#cbd5e1">Unicode typing for any language</text>
+      <text x="22" y="126" font-size="15" fill="#cbd5e1">(Cyrillic, emoji, symbols), hotkeys like</text>
+      <text x="22" y="150" font-size="15" fill="#cbd5e1">CTRL+S / ALT+TAB / WIN+D, safe paste.</text>
+    </g>
+
+    <!-- 4 Windows -->
+    <g transform="translate(60,392)">
+      <rect width="344" height="176" rx="18" fill="#0d1428" stroke="#1e2a44"/>
+      <rect x="20" y="20" width="46" height="46" rx="12" fill="#047857" fill-opacity="0.35"/>
+      <g transform="translate(29,30)" fill="none" stroke="#6ee7b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="0" y="2" width="28" height="22" rx="4"/>
+        <path d="M0,9 h28"/>
+        <path d="M8,17 l3,3 l6,-7"/>
+      </g>
+      <text x="80" y="42" font-size="20" font-weight="700" fill="#f1f5f9">Windows</text>
+      <text x="80" y="62" font-size="13" fill="#34d399">window.ps1</text>
+      <text x="22" y="102" font-size="15" fill="#cbd5e1">List visible windows, read the foreground</text>
+      <text x="22" y="126" font-size="15" fill="#cbd5e1">window, focus, minimize, maximize, move,</text>
+      <text x="22" y="150" font-size="15" fill="#cbd5e1">close, or wait until a window appears.</text>
+    </g>
+
+    <!-- 5 Apps -->
+    <g transform="translate(428,392)">
+      <rect width="344" height="176" rx="18" fill="#0d1428" stroke="#1e2a44"/>
+      <rect x="20" y="20" width="46" height="46" rx="12" fill="#047857" fill-opacity="0.35"/>
+      <g transform="translate(29,30)" fill="none" stroke="#6ee7b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4,2 L24,12 L15,15 L12,24 Z" fill="#6ee7b7" fill-opacity="0.25"/>
+        <path d="M20,22 l4,4 M24,20 l-4,6"/>
+      </g>
+      <text x="80" y="42" font-size="20" font-weight="700" fill="#f1f5f9">Apps</text>
+      <text x="80" y="62" font-size="13" fill="#34d399">app.ps1</text>
+      <text x="22" y="102" font-size="15" fill="#cbd5e1">Launch executables, documents, shell URIs</text>
+      <text x="22" y="126" font-size="15" fill="#cbd5e1">(ms-settings:) and URLs; list windowed</text>
+      <text x="22" y="150" font-size="15" fill="#cbd5e1">processes; gracefully stop a program.</text>
+    </g>
+
+    <!-- 6 Clipboard -->
+    <g transform="translate(796,392)">
+      <rect width="344" height="176" rx="18" fill="#0d1428" stroke="#1e2a44"/>
+      <rect x="20" y="20" width="46" height="46" rx="12" fill="#b45309" fill-opacity="0.35"/>
+      <g transform="translate(31,29)" fill="none" stroke="#fcd34d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="4" width="20" height="23" rx="4"/>
+        <rect x="9" y="0" width="8" height="7" rx="2.5" fill="#0d1428"/>
+        <path d="M8,14 h10 M8,20 h7"/>
+      </g>
+      <text x="80" y="42" font-size="20" font-weight="700" fill="#f1f5f9">Clipboard</text>
+      <text x="80" y="62" font-size="13" fill="#fbbf24">clipboard.ps1</text>
+      <text x="22" y="102" font-size="15" fill="#cbd5e1">Read or write text on the clipboard,</text>
+      <text x="22" y="126" font-size="15" fill="#cbd5e1">or paste long text atomically and restore</text>
+      <text x="22" y="150" font-size="15" fill="#cbd5e1">the user's clipboard after pasting.</text>
+    </g>
+  </g>
+
+  <text x="600" y="612" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#64748b" text-anchor="middle">Safety-first: screenshots &amp; hovers are free · clicks, typing, app launches and hotkeys ask the user first</text>
+</svg>
