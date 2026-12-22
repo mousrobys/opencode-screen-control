@@ -1,6 +1,6 @@
-# Keyboard input: Unicode text typing, key combinations (hotkeys) and clipboard paste.
+﻿# Keyboard input: Unicode text typing, key combinations (hotkeys) and clipboard paste.
 #
-#   keyboard.ps1 type -Text "Hello, мир!" [-DelayMs 8]
+#   keyboard.ps1 type -Text "Hello, мир!" [-DelayMs 0]   (0 = fastest, no pauses; >0 pauses briefly after each character)
 #   keyboard.ps1 type -TextFile C:\path\to\text.txt
 #   keyboard.ps1 key -Keys "CTRL+S" [-Repeat 1]
 #   keyboard.ps1 key -Keys "CTRL+SHIFT+T"     keyboard.ps1 key -Keys "ALT+TAB"     keyboard.ps1 key -Keys "ENTER"
@@ -18,7 +18,7 @@ param(
     [string]$TextFile,
     [string]$Keys,
     [int]$Repeat = 1,
-    [int]$DelayMs = 8,
+    [int]$DelayMs = 0,
     [switch]$RestoreClipboard
 )
 
@@ -52,11 +52,11 @@ function Invoke-KeyCombo([string]$combo) {
     $tokens = @($combo -split '\+' | Where-Object { $_.Trim() -ne '' })
     if ($tokens.Count -eq 0) { throw 'Empty -Keys value.' }
     $vks = @($tokens | ForEach-Object { Resolve-KeyToken $_ })
-    foreach ($vk in $vks) { [ScreenControl.Native]::Key($vk, $true, ($extendedKeys -contains [int]$vk)); Start-Sleep -Milliseconds 12 }
-    Start-Sleep -Milliseconds 25
+    foreach ($vk in $vks) { [ScreenControl.Native]::Key($vk, $true, ($extendedKeys -contains [int]$vk)); [ScreenControl.Native]::Sleep(4) }
+    [ScreenControl.Native]::Sleep(8)
     for ($i = $vks.Count - 1; $i -ge 0; $i--) {
         $vk = $vks[$i]
-        [ScreenControl.Native]::Key($vk, $false, ($extendedKeys -contains [int]$vk)); Start-Sleep -Milliseconds 12
+        [ScreenControl.Native]::Key($vk, $false, ($extendedKeys -contains [int]$vk)); [ScreenControl.Native]::Sleep(3)
     }
 }
 
@@ -71,32 +71,16 @@ function Get-InputText {
 
 if ($Action -eq 'type') {
     $value = Get-InputText
-    for ($i = 0; $i -lt $value.Length; $i++) {
-        $code = [int]$value[$i]
-        if ($code -eq 13) { continue }                      # CR of CRLF: ignore, LF sends Enter
-        elseif ($code -eq 10) {
-            if ($null -eq $script:vkEnter) { $script:vkEnter = [uint16]0x0D }
-            [ScreenControl.Native]::Key([uint16]0x0D, $true, $false); Start-Sleep -Milliseconds 10
-            [ScreenControl.Native]::Key([uint16]0x0D, $false, $false)
-        }
-        elseif ($code -eq 9) {
-            [ScreenControl.Native]::Key([uint16]0x09, $true, $false); Start-Sleep -Milliseconds 10
-            [ScreenControl.Native]::Key([uint16]0x09, $false, $false)
-        }
-        else {
-            [ScreenControl.Native]::UnicodeChar($value[$i], $true)
-            [ScreenControl.Native]::UnicodeChar($value[$i], $false)
-        }
-        if ($DelayMs -gt 0) { Start-Sleep -Milliseconds $DelayMs }
-    }
-    Write-JsonResult ([pscustomobject]@{ action = 'type'; chars = $value.Length; ok = $true })
+    $chunkDelay = if ($DelayMs -gt 0) { $DelayMs } else { 0 }
+    $sent = [ScreenControl.Native]::TypeText($value, $chunkDelay)
+    Write-JsonResult ([pscustomobject]@{ action = 'type'; chars = $sent; ok = $true })
 }
 elseif ($Action -eq 'key') {
     if (-not $Keys) { throw 'Action key requires -Keys (for example "CTRL+S" or "ENTER").' }
     if ($Repeat -lt 1) { throw '-Repeat must be at least 1.' }
     for ($i = 0; $i -lt $Repeat; $i++) {
         Invoke-KeyCombo $Keys
-        if ($i -lt $Repeat - 1) { Start-Sleep -Milliseconds 60 }
+        if ($i -lt $Repeat - 1) { [ScreenControl.Native]::Sleep(40) }
     }
     Write-JsonResult ([pscustomobject]@{ action = 'key'; keys = $Keys; repeat = $Repeat; ok = $true })
 }
@@ -108,9 +92,9 @@ elseif ($Action -eq 'paste') {
         try { $prev = Get-Clipboard -Raw -ErrorAction Stop; $hadPrev = ($null -ne $prev) } catch { }
     }
     Set-Clipboard -Value $value
-    Start-Sleep -Milliseconds 150
+    [ScreenControl.Native]::Sleep(80)
     Invoke-KeyCombo 'CTRL+V'
-    Start-Sleep -Milliseconds 200
+    [ScreenControl.Native]::Sleep(120)
     if ($RestoreClipboard -and $hadPrev) {
         try { Set-Clipboard -Value $prev } catch { }
     }

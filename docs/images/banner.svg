@@ -46,7 +46,7 @@
   <g font-family="Segoe UI, Arial, sans-serif">
     <rect x="64" y="64" width="262" height="36" rx="18" fill="#0f172a" stroke="#1e3a5f"/>
     <circle cx="86" cy="82" r="5" fill="#34d399"/>
-    <text x="100" y="87" font-size="15" fill="#a5f3fc" letter-spacing="0.5">OpenCode skill · v1.0.0 · MIT</text>
+    <text x="100" y="87" font-size="15" fill="#a5f3fc" letter-spacing="0.5">OpenCode skill · v2.0.0 · MIT</text>
 
     <text x="62" y="196" font-size="84" font-weight="800" fill="#f8fafc" letter-spacing="-2">Screen</text>
     <text x="62" y="282" font-size="84" font-weight="800" fill="url(#title)" letter-spacing="-2">Control</text>
